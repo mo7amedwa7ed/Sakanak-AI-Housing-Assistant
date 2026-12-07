@@ -1,0 +1,3 @@
+﻿property_id,title,description,type,university,area,city,genderPolicy,amenities,status
+P101,سكن مشترك قريب من جامعة دمنهور,سكن طلابي مشترك قريب من الجامعة، متوفر به واي فاي ومطبخ.,sharedRoom,Damanhour University,Damanhour,Damanhour,male,"['wifi', 'kitchen']",active
+P102,سكن مشترك للطالبات,سكن هادئ للطالبات قريب من المواصلات والخدمات.,sharedRoom,Damanhour University,Damanhour,Damanhour,female,"['wifi', 'washingMachine']",active

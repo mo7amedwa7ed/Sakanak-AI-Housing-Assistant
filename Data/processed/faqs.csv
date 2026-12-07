@@ -1,0 +1,6 @@
+﻿faq_id,question,answer,category,language
+F001,How can I create an account?,You can create an account by registering through the SAKANAK platform.,Registration,en
+F002,إزاي أعمل حساب على سكنك؟,تقدر تعمل حساب من خلال صفحة التسجيل على منصة سكنك.,Registration,ar
+F003,How can I search for available apartments?,You can browse available apartment listings using the housing search page.,Housing Search,en
+F004,إزاي أدور على سرير متاح؟,تقدر تبحث عن الأسرّة المتاحة من خلال صفحة البحث عن السكن.,Housing Search,ar
+F005,How can I contact the property owner?,You can use the contact options available on the property details page.,Communication,en
