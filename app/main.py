@@ -2,14 +2,19 @@
 import os
 import hmac
 
+from dotenv import load_dotenv
+load_dotenv()
+
 from fastapi import FastAPI, HTTPException, Depends, Header
 from pydantic import BaseModel, Field
 
-from app.retrieval import semantic_search, format_search_results
-
-from dotenv import load_dotenv
-
-load_dotenv()
+from app.retrieval import (
+    semantic_search,
+    format_search_results,
+    upsert_document,
+    delete_document,
+    rebuild_index
+)
 
 
 app = FastAPI(
@@ -19,7 +24,9 @@ app = FastAPI(
 )
 
 
-
+# =========================
+# Request Models
+# =========================
 
 class SearchRequest(BaseModel):
     query: str = Field(min_length=1)
@@ -31,6 +38,25 @@ class SearchRequest(BaseModel):
     available_only: bool = False
 
 
+class IndexRequest(BaseModel):
+    text: str = Field(min_length=1)
+    metadata: dict[str, str | int | float | bool]
+
+
+class IndexDocument(BaseModel):
+    document_type: str
+    document_id: str = Field(min_length=1)
+    text: str = Field(min_length=1)
+    metadata: dict[str, str | int | float | bool]
+
+
+class RebuildRequest(BaseModel):
+    documents: list[IndexDocument] = Field(min_length=1)
+
+
+# =========================
+# API Key Authentication
+# =========================
 
 def verify_api_key(
     x_api_key: str = Header(..., alias="X-API-Key")
@@ -50,6 +76,9 @@ def verify_api_key(
         )
 
 
+# =========================
+# Basic Endpoints
+# =========================
 
 @app.get("/")
 def home():
@@ -58,14 +87,16 @@ def home():
     }
 
 
-
-
 @app.get("/health")
 def health_check():
     return {
         "status": "healthy"
     }
 
+
+# =========================
+# Search Endpoint
+# =========================
 
 @app.post("/search")
 def search(
@@ -93,4 +124,99 @@ def search(
         raise HTTPException(
             status_code=500,
             detail="An internal error occurred while processing the search"
+        )
+
+
+# =========================
+# Index Upsert Endpoint
+# =========================
+
+@app.put("/index/{document_type}/{document_id}")
+def index_document(
+    document_type: str,
+    document_id: str,
+    request: IndexRequest,
+    _: None = Depends(verify_api_key)
+):
+    try:
+        result = upsert_document(
+            document_type=document_type,
+            document_id=document_id,
+            text=request.text,
+            metadata=request.metadata
+        )
+
+        return result
+
+    except ValueError as error:
+        raise HTTPException(
+            status_code=400,
+            detail=str(error)
+        )
+
+    except Exception:
+        raise HTTPException(
+            status_code=500,
+            detail="An internal error occurred while indexing the document"
+        )
+
+
+# =========================
+# Index Delete Endpoint
+# =========================
+
+@app.delete("/index/{document_type}/{document_id}")
+def remove_indexed_document(
+    document_type: str,
+    document_id: str,
+    _: None = Depends(verify_api_key)
+):
+    try:
+        result = delete_document(
+            document_type=document_type,
+            document_id=document_id
+        )
+
+        return result
+
+    except ValueError as error:
+        raise HTTPException(
+            status_code=400,
+            detail=str(error)
+        )
+
+    except Exception:
+        raise HTTPException(
+            status_code=500,
+            detail="An internal error occurred while deleting the document"
+        )
+
+
+# =========================
+# Bulk Index Rebuild Endpoint
+# =========================
+
+@app.post("/index/rebuild")
+def rebuild(
+    request: RebuildRequest,
+    _: None = Depends(verify_api_key)
+):
+    try:
+        documents = [
+            document.model_dump()
+            for document in request.documents
+        ]
+
+        return rebuild_index(documents)
+
+    except ValueError as error:
+        raise HTTPException(
+            status_code=400,
+            detail=str(error)
+        )
+
+    except Exception:
+        raise HTTPException(
+            status_code=500,
+            detail="An internal error occurred while rebuilding the index"
         )
