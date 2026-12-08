@@ -1,0 +1,49 @@
+﻿bed_id,propertyId,roomId,label,price,status_x,property_id,title,description,type,university,area,city,genderPolicy,amenities,status_y,university_name_ar,university_name_en,normalized_university_ar,normalized_university_en,normalized_title,normalized_description,normalized_area,document
+B001,P101,R001,Bed 1,1500,available,P101,سكن مشترك قريب من جامعة دمنهور,سكن طلابي مشترك قريب من الجامعة، متوفر به واي فاي ومطبخ.,sharedRoom,du_coll,Damanhour,Damanhour,male,"['wifi', 'kitchen']",active,جامعة دمنهور - دمنهور,Damanhour University - Damanhour,جامعة دمنهور - دمنهور,Damanhour University - Damanhour,سكن مشترك قريب من جامعة دمنهور,سكن طلابي مشترك قريب من الجامعة، متوفر به واي فاي ومطبخ.,Damanhour,"Bed Label: Bed 1
+    Bed Price: 1500
+    Bed Status: available
+    Accommodation Title: سكن مشترك قريب من جامعة دمنهور
+    Description: سكن طلابي مشترك قريب من الجامعة، متوفر به واي فاي ومطبخ.
+    University Code: du_coll
+    University (Arabic): جامعة دمنهور - دمنهور
+    University (English): Damanhour University - Damanhour
+    Area: Damanhour
+    City: Damanhour
+    Gender Policy: male
+    Amenities: wifi, kitchen"
+B002,P101,R001,Bed 2,1500,occupied,P101,سكن مشترك قريب من جامعة دمنهور,سكن طلابي مشترك قريب من الجامعة، متوفر به واي فاي ومطبخ.,sharedRoom,du_coll,Damanhour,Damanhour,male,"['wifi', 'kitchen']",active,جامعة دمنهور - دمنهور,Damanhour University - Damanhour,جامعة دمنهور - دمنهور,Damanhour University - Damanhour,سكن مشترك قريب من جامعة دمنهور,سكن طلابي مشترك قريب من الجامعة، متوفر به واي فاي ومطبخ.,Damanhour,"Bed Label: Bed 2
+    Bed Price: 1500
+    Bed Status: occupied
+    Accommodation Title: سكن مشترك قريب من جامعة دمنهور
+    Description: سكن طلابي مشترك قريب من الجامعة، متوفر به واي فاي ومطبخ.
+    University Code: du_coll
+    University (Arabic): جامعة دمنهور - دمنهور
+    University (English): Damanhour University - Damanhour
+    Area: Damanhour
+    City: Damanhour
+    Gender Policy: male
+    Amenities: wifi, kitchen"
+B003,P102,R002,Bed 1,1800,available,P102,سكن مشترك للطالبات,سكن هادئ للطالبات قريب من المواصلات والخدمات.,sharedRoom,du_coll,Damanhour,Damanhour,female,"['wifi', 'washingMachine']",active,جامعة دمنهور - دمنهور,Damanhour University - Damanhour,جامعة دمنهور - دمنهور,Damanhour University - Damanhour,سكن مشترك للطالبات,سكن هادئ للطالبات قريب من المواصلات والخدمات.,Damanhour,"Bed Label: Bed 1
+    Bed Price: 1800
+    Bed Status: available
+    Accommodation Title: سكن مشترك للطالبات
+    Description: سكن هادئ للطالبات قريب من المواصلات والخدمات.
+    University Code: du_coll
+    University (Arabic): جامعة دمنهور - دمنهور
+    University (English): Damanhour University - Damanhour
+    Area: Damanhour
+    City: Damanhour
+    Gender Policy: female
+    Amenities: wifi, washingMachine"
+B004,P102,R002,Bed 2,1800,available,P102,سكن مشترك للطالبات,سكن هادئ للطالبات قريب من المواصلات والخدمات.,sharedRoom,du_coll,Damanhour,Damanhour,female,"['wifi', 'washingMachine']",active,جامعة دمنهور - دمنهور,Damanhour University - Damanhour,جامعة دمنهور - دمنهور,Damanhour University - Damanhour,سكن مشترك للطالبات,سكن هادئ للطالبات قريب من المواصلات والخدمات.,Damanhour,"Bed Label: Bed 2
+    Bed Price: 1800
+    Bed Status: available
+    Accommodation Title: سكن مشترك للطالبات
+    Description: سكن هادئ للطالبات قريب من المواصلات والخدمات.
+    University Code: du_coll
+    University (Arabic): جامعة دمنهور - دمنهور
+    University (English): Damanhour University - Damanhour
+    Area: Damanhour
+    City: Damanhour
+    Gender Policy: female
+    Amenities: wifi, washingMachine"

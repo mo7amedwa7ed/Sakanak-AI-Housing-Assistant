@@ -1,0 +1,43 @@
+﻿property_id,title,description,type,price,university,area,city,distanceMinutes,genderPolicy,bedrooms,bathrooms,amenities,houseRules,status,university_name_ar,university_name_en,normalized_university_ar,normalized_university_en,normalized_title,normalized_description,document
+P001,شقة مفروشة قريبة من جامعة دمنهور,شقة مفروشة للطلاب قريبة من الجامعة، بها واي فاي وتكييف ومطبخ مجهز.,apartment,5000,du_coll,Damanhour,Damanhour,10,male,2,1,"['wifi', 'ac', 'kitchen']",['noSmoking'],active,جامعة دمنهور - دمنهور,Damanhour University - Damanhour,جامعة دمنهور - دمنهور,Damanhour University - Damanhour,شقة مفروشة قريبة من جامعة دمنهور,شقة مفروشة للطلاب قريبة من الجامعة، بها واي فاي وتكييف ومطبخ مجهز.,"Property Title: شقة مفروشة قريبة من جامعة دمنهور
+    Description: شقة مفروشة للطلاب قريبة من الجامعة، بها واي فاي وتكييف ومطبخ مجهز.
+    University Code: du_coll
+    University (Arabic): جامعة دمنهور - دمنهور
+    University (English): Damanhour University - Damanhour
+    Area: Damanhour
+    City: Damanhour
+    Distance to University: 10 minutes
+    Price: 5000
+    Gender Policy: male
+    Bedrooms: 2
+    Bathrooms: 1
+    Amenities: wifi, ac, kitchen
+    House Rules: noSmoking"
+P002,شقة للطالبات بجوار جامعة دمنهور,شقة هادئة ومجهزة بالكامل للطالبات، قريبة من المواصلات والجامعة.,apartment,6500,du_coll,Damanhour,Damanhour,5,female,3,1,"['wifi', 'washingMachine', 'kitchen']","['quietHours', 'noSmoking']",active,جامعة دمنهور - دمنهور,Damanhour University - Damanhour,جامعة دمنهور - دمنهور,Damanhour University - Damanhour,شقة للطالبات بجوار جامعة دمنهور,شقة هادئة ومجهزة بالكامل للطالبات، قريبة من المواصلات والجامعة.,"Property Title: شقة للطالبات بجوار جامعة دمنهور
+    Description: شقة هادئة ومجهزة بالكامل للطالبات، قريبة من المواصلات والجامعة.
+    University Code: du_coll
+    University (Arabic): جامعة دمنهور - دمنهور
+    University (English): Damanhour University - Damanhour
+    Area: Damanhour
+    City: Damanhour
+    Distance to University: 5 minutes
+    Price: 6500
+    Gender Policy: female
+    Bedrooms: 3
+    Bathrooms: 1
+    Amenities: wifi, washingMachine, kitchen
+    House Rules: quietHours, noSmoking"
+P003,شقة اقتصادية في وسط دمنهور,شقة بسيطة مناسبة للطلاب، قريبة من الخدمات والمواصلات.,apartment,4000,du_coll,Damanhour,Damanhour,20,any,2,1,"['kitchen', 'heater']",['noPets'],active,جامعة دمنهور - دمنهور,Damanhour University - Damanhour,جامعة دمنهور - دمنهور,Damanhour University - Damanhour,شقة اقتصادية في وسط دمنهور,شقة بسيطة مناسبة للطلاب، قريبة من الخدمات والمواصلات.,"Property Title: شقة اقتصادية في وسط دمنهور
+    Description: شقة بسيطة مناسبة للطلاب، قريبة من الخدمات والمواصلات.
+    University Code: du_coll
+    University (Arabic): جامعة دمنهور - دمنهور
+    University (English): Damanhour University - Damanhour
+    Area: Damanhour
+    City: Damanhour
+    Distance to University: 20 minutes
+    Price: 4000
+    Gender Policy: any
+    Bedrooms: 2
+    Bathrooms: 1
+    Amenities: kitchen, heater
+    House Rules: noPets"
